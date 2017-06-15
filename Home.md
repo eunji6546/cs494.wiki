@@ -12,7 +12,7 @@ arcus admin image를 pull 한 container에 mysql, flask 설치. 버튼 클릭으
 
 3. [Client using arcus](https://github.com/eunji6546/cs494/wiki/client-using-arcus) <br>
 
-4. [Ngrinder] (https://github.com/eunji6546/cs494/wiki/Ngrinder) <br>
+4. [N grinder] (https://github.com/eunji6546/cs494/wiki/Ngrinder) <br>
 
 # TODO 
 arcus ip주소 다시 세팅하다가 엉킴 망할!
