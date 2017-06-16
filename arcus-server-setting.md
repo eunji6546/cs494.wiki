@@ -25,6 +25,7 @@ arcus-admin arcus-memcached-1 arcus-memcached-2 arcus-memcached-3` <br>
        `$ ssh docker inspect -f '{{ .NetworkSettings.IPAddress }}' arcus-memcached-3`
 
 3. Arcus cache cloud setting 
+### arcus part 
 * arcus-admin bash 로 실행 
 `docker exec -it arcus-admin bash` <br>
 * /opt/arcus/scripts 로 이동 
@@ -32,16 +33,37 @@ arcus-admin arcus-memcached-1 arcus-memcached-2 arcus-memcached-3` <br>
 * scripst/arcus.sh 안의 zklist 수정 
 `sed -i 's/127.0.0.1:2181/[arcus-admin container IP]:2181/g' arcus.sh`<br>
 
-* arcus 접속 키 생성
+* arcus 접속 키 생성 (public key)
 
 
-     `ssh-keygen -t dsa -P '' -f "/root/.ssh/id_dsa"
-     cat /root/.ssh/id_dsa.pub >> /root/.ssh/authorized_keys
-     chmod 644 /root/.ssh/authorized_keys`
+     `ssh-keygen -t dsa -P '' -f "/root/.ssh/id_dsa"` <br>
+     `cat /root/.ssh/id_dsa.pub >> /root/.ssh/authorized_keys` <br>
+     `chmod 644 /root/.ssh/authorized_keys`
 
+* key를 memcached 로 배포 ( memcached 의 비밀번호는 memcached이다) <br>
+`scp /root/.ssh/authorized_keys root@[memcached-1 IP]:/root/.ssh`<br>
+`scp /root/.ssh/authorized_keys root@[memcached-2 IP]:/root/.ssh`<br>
+`scp /root/.ssh/authorized_keys root@[memcached-3 IP]:/root/.ssh`<br>
 
 * conf/ruo91.json 파일을 적절히 수정 <br>
     serviceCode : 내가 정할 클라우드 이름 'oss-cloud' <br>
     servers : json형식에 맞게 ip 를 각각 memcached의 ip로 바꿔준다. <br>
+
 * deploy 
-`./arcus.sh deploy 
+`./arcus.sh deploy conf/ruo91.json`
+
+### with zookeeper 
+* init zookeeper 
+`./arcus.sh zookeeper init` <br>
+* start zookeeper 
+`./arcus.sh zookeeper start` <br> 
+
+### with memcached 
+* start memcached 
+`./arcus.sh memcached start [serviceCode]`<br>
+conf/ruo91.json 파일에 적어준 서비스 코드를 적으면 된다. 
+* 잘 되었는지 확인 
+`./arcus.sh memcached listall`<br>
+`./arcus.sh memcached list [serviceCode]`<br>
+![testImage](https://github.com/eunji6546/cs494/blob/master/images/arcus_cloud_setting.png) <br>
+테스트 용으로 memcached를 하나만 등록했을 때 잘 연결된 모습 
