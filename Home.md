@@ -1,6 +1,18 @@
 Welcome to the cs494 wiki!
 ===========================
-cs494 project 진행 상황 
+cs494 project 진행 상황 리포트 
+
+- 사용 컨테이너 구성 <br>
+![Container_list](./images/container_list.png)
+* oss1 : client application and mysql server ( 이 컨테이너를 계속해서 commit하고 다시 이미지를 받아 사용하였다. ) 
+* arcus-admin 
+* arcus-memcached-1
+* arcus-memcached-2
+* arcus-memcached-3
+* ngrinder/controller:3.4 
+* ngrinder/agent:3.4 with port 9010
+* ngrinder/agent:3.4 with port 9011
+
 
 
 
