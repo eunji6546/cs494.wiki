@@ -24,7 +24,7 @@ $ sudo apt-get install python3-setuptools
 ### 4. kazoo install <br> 
 `$pip install kazoo`
 
-## Arcus python clinet 
+## Arcus python client 
 ### 1. clone arcus-python-client <br>
 `$ https://github.com/naver/arcus-python-client.git `
 
