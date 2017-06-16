@@ -16,7 +16,7 @@ cs494 project 진행 상황 리포트
 
 
 ### What I've Done  
-0. [Things do before this project](https://) <br>
+0. [Things do before this project](https://github.com/eunji6546/cs494/wiki/images) <br>
 리눅스 사용여부, 가상화(VMware, VirtualBox) 사용여부, 도커(Docker) 사용여부 <br>
 1. [Client application & mysql part](https://github.com/eunji6546/cs494/wiki/clientNsqlNadmin)<br>
 arcus admin image를 pull 한 container에 mysql, flask 설치. 버튼 클릭으로 CRUD를 수행하는 간단한 html 작성. <br>
