@@ -13,7 +13,7 @@ ref <http://www.yongbok.net/blog/arcus-open-source-cloud-cache-server/>
      `$ docker run -d --name="arcus-memcached-2" -h "memcached-2" ruo91/arcus:memcached`<br>
      `$ docker run -d --name="arcus-memcached-3" -h "memcached-3" ruo91/arcus:memcached`<br>
 
-##2. SSH 접속 <br>
+## 2. SSH 접속 <br>
 arcus-admin, arcus-memcached의 SSH password는 각각 "arcus", "memcached".<br>
      `$ docker inspect -f '{{ .NetworkSettings.IPAddress }}' \
 arcus-admin arcus-memcached-1 arcus-memcached-2 arcus-memcached-3` <br>
@@ -24,7 +24,7 @@ arcus-admin arcus-memcached-1 arcus-memcached-2 arcus-memcached-3` <br>
        `$ ssh docker inspect -f '{{ .NetworkSettings.IPAddress }}' arcus-memcached-2`
        `$ ssh docker inspect -f '{{ .NetworkSettings.IPAddress }}' arcus-memcached-3`
 
-##3. Arcus cache cloud setting 
+## 3. Arcus cache cloud setting 
 ### arcus part 
 * arcus-admin bash 로 실행 
 `docker exec -it arcus-admin bash` <br>
@@ -61,8 +61,8 @@ arcus-admin arcus-memcached-1 arcus-memcached-2 arcus-memcached-3` <br>
 ### with memcached 
 * start memcached 
 `./arcus.sh memcached start [serviceCode]`<br>
-conf/ruo91.json 파일에 적어준 서비스 코드를 적으면 된다. 
-##5. 잘 되었는지 확인 
+conf/ruo91.json 파일에 적어준 서비스 코드를 적으면 된다. <br>
+## 5. 잘 되었는지 확인 
 `./arcus.sh memcached listall`<br>
 `./arcus.sh memcached list [serviceCode]`<br>
 ![testImage](https://github.com/eunji6546/cs494/blob/master/images/arcus_cloud_setting.png) <br>
