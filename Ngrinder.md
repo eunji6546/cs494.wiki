@@ -19,3 +19,7 @@ application 이 돌고있는 컨테이너의 포트포워딩이 5000:5000 이므
 java.net.ConnectException: Connection refused
 	at HTTPClient.HTTPConnection$EstablishConnection.run(HTTPConnection.java:4082) ~[grinder-httpclient-3.9.1.jar:na]`<br>
 구글링을 해봤는데 아직 해결하지 못했다 ! 엉엉 
+
+### 3. Future work 
+커넥션 문제가 해결 된다면 mysql을 직접 거치는 어플리케이션에 스트레스를 주었을 때 성능에 대한 결과를 얻을 수 있다. <br>
+test 스크립트로 insert, delete, update 하는 post request를 보내 각각에 대한 성능 분석이 가능하며 종합적인 성능도 알 수 있다. 
