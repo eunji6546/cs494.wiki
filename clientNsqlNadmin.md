@@ -6,10 +6,14 @@
       $ docker pull ruo91/arcus
 
 2. install mysql server 
--
-$ pip install mysql 
 
-3. install flask 
+     `$ sudo apt-get update`<br>
+     `$ sudo apt-get install mysql-server`<br>
+username 은 root, password 도 root 로 정해주었다. <br>
+3. install flask <br>
+    virtualenv로 설치할 것을 권장하는데, 컨테이너 지우고 다시 받아오지뭐~ 하는 마음에 그냥 pip으로 설치했다 :)<br> 
+     `$ pip install flask `
 
-4. CRDU python code 작성 및 대응하는 html 작성 
+4. CRDU python code 작성 및 대응하는 html 작성 <br>
+
 
