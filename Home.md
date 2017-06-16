@@ -23,12 +23,17 @@ arcus admin image를 pull 한 container에 mysql, flask 설치. 버튼 클릭으
 2. [Arcus server setting](https://github.com/eunji6546/cs494/wiki/arcus-server-setting) <br>
 Arcus-admin server 한 대와 arcus-memcached server 3 대로 cache cloud 구성 <br>
 3. [Client using arcus](https://github.com/eunji6546/cs494/wiki/client-using-arcus) <br>
-4. [N grinder] (https://github.com/eunji6546/cs494/wiki/Ngrinder) <br>
+4. [N grinder](https://github.com/eunji6546/cs494/wiki/Ngrinder) <br>
 
 ### What I struggle 
 * arcus ip주소 다시 세팅하다가 엉킴 망할!
 * Ngrinder connection 문제 해결
 
 ### TODO 
-nBASE
-HUBBLEMON
+* 현재 mysql서버에서 직접 가져오는 CRDU.py를 arcus 캐쉬 서버를 거치도록 코드 수정 
+* Ngrider로 스트레스를 주어 그 둘의 성능 비교 
+* nBase-ARC의 사용과 성능비교
+* HUBBLEMON 으로 모니터링 
+
+### Pull Request 
+* <https://github.com/naver/arcus-java-client/pull/108>
