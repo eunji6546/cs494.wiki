@@ -26,7 +26,6 @@ Arcus-admin server 한 대와 arcus-memcached server 3 대로 cache cloud 구성
 4. [N grinder](https://github.com/eunji6546/cs494/wiki/Ngrinder) <br>
 
 ### What I struggle 
-* arcus ip주소 다시 세팅하다가 엉킴 망할!
 * Ngrinder connection 문제 해결
 
 ### TODO 
@@ -37,3 +36,7 @@ Arcus-admin server 한 대와 arcus-memcached server 3 대로 cache cloud 구성
 
 ### Pull Request 
 * <https://github.com/naver/arcus-java-client/pull/108>
+
+### Comment 
+- 듀는 지났지만 저 'Struggle' 부분을 어떻게 해결할 수 있는지 알려주실 수 있을까요.. 
+- 제가 듀가 길다고 끝까지 미루다 피를 본 사람이네요. 조금만 더 일찍 시작했더라면 하는 아쉬움이 남네요. 마지막 남은 플젝 하나만 끝내고 다시 해보려고해요!! (과연?) 
