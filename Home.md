@@ -35,7 +35,7 @@ Arcus-admin server 한 대와 arcus-memcached server 3 대로 cache cloud 구성
 * HUBBLEMON 으로 모니터링 
 
 ### Pull Request 
-* <https://github.com/naver/arcus-java-client/pull/108>
+* <https://github.com/naver/arcus-java-client/pull/110>
 
 ### Comment 
 - 듀는 지났지만 저 'Struggle' 부분을 어떻게 해결할 수 있는지 알려주실 수 있을까요.. 
